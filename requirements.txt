@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+qiskit>=2.0
+qiskit-aer>=0.17
+pennylane>=0.40
